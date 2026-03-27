@@ -43,5 +43,5 @@ Detection outputs were converted into a proxy measurement of shelf occupancy rat
 ![Input](Test/input.jpg)
 
 ### Output
-![Output](Test/input.jpg)
+![Output](Test/output.jpg)
 
